@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Сканер
+Name[ru]=Сканер
+Name[en]=Scanner
+Comment=Сканирование, просмотр и сохранение документов
+Exec=/usr/bin/scanner
+TryExec=/usr/bin/scanner
+Icon=ru.local.Scanner
+Terminal=false
+Categories=Graphics;Scanning;GTK;
+StartupNotify=true
+StartupWMClass=ru.local.Scanner
+DBusActivatable=false
